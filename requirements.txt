@@ -1,0 +1,16 @@
+opencv-python
+ultralytics
+easyocr
+pyttsx3
+ipywidgets
+notebook
+numpy
+pillow
+sounddevice
+vosk
+requests
+mediapipe
+transformers
+accelerate
+timm
+torch
